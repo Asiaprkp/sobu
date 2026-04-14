@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Єдина платформа відділу СОБ</title>
+<title>Єдина інформаційно-методична платформа відділу СОБ УПП в Чернівецькій області</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -247,8 +247,8 @@
 <div class="login-overlay" id="loginOverlay">
   <div class="login-box">
     <div class="login-logo">🛡️</div>
-    <div class="login-title">Єдина платформа СОБ</div>
-    <div class="login-sub">Управління патрульної поліції в Чернівецькій області</div>
+    <div class="login-title">Єдина інформаційно-методична платформа відділу СОБ </div>
+    <div class="login-sub">УПП в Чернівецькій області</div>
     <div class="login-field">
       <label>Логін</label>
       <input type="text" id="loginUsername" placeholder="admin" autocomplete="username">
@@ -267,15 +267,15 @@
   <div class="header-left">
     <div class="header-logo">🛡️</div>
     <div class="header-title">
-      <h1>Єдина платформа відділу СОБ</h1>
-      <p>Управління патрульної поліції в Чернівецькій області</p>
+      <h1>Єдина інформаційно-методична платформа відділу СОБ </h1>
+      <p>УПП в Чернівецькій області</p>
     </div>
   </div>
   <div class="header-right">
     <div class="admin-info">
       <div class="admin-avatar">👮</div>
       <div class="admin-name">
-        <span style="font-size:11px;opacity:0.8">Інспектор</span>
+        <span style="font-size:11px;opacity:0.8">Інспектор Ігор </span>
         <strong id="adminNameDisplay">Адмін</strong>
       </div>
       <span class="admin-badge">⭐ ADMIN</span>
@@ -313,8 +313,8 @@
     <rect x="403" y="50" width="4" height="4" fill="#f5c842" opacity="0.7"/>
   </svg>
   <div class="hero-text">
-    <h2>Єдина платформа відділу СОБ</h2>
-    <p>Управління патрульної поліції в Чернівецькій області</p>
+    <h2>Єдина інформаційно-методична платформа відділу СОБ</h2>
+    <p>УПП в Чернівецькій області</p>
     <div class="tagline">Безпека <span>в кожному закладі освіти</span></div>
   </div>
   <div class="hero-officer">
@@ -361,17 +361,17 @@
       <div class="doc-item">
         <div class="doc-icon">📋</div>
         <div class="doc-title">Зміни у Законі «Про освіту»</div>
-        <div class="doc-date">12.01.2024</div>
+        <div class="doc-date">12.01.2026</div>
       </div>
       <div class="doc-item">
         <div class="doc-icon">▶️</div>
         <div class="doc-title">Нові рекомендації щодо булінгу</div>
-        <div class="doc-date">10.01.2024</div>
+        <div class="doc-date">10.01.2026</div>
       </div>
       <div class="doc-item">
         <div class="doc-icon">📋</div>
         <div class="doc-title">Інструкція поводження при НС</div>
-        <div class="doc-date">05.01.2024</div>
+        <div class="doc-date">05.01.2026</div>
       </div>
     </div>
   </div>
@@ -384,21 +384,21 @@
           <span class="news-icon">📋</span>
           <span class="news-title">Зміни у Законі «Про освіту»</span>
         </div>
-        <div class="news-date">12.01.2024</div>
+        <div class="news-date">12.01.2026</div>
       </div>
       <div class="news-item">
         <div class="news-header">
           <span class="news-icon">📋</span>
           <span class="news-title">Нові рекомендації щодо булінгу</span>
         </div>
-        <div class="news-date">10.01.2024</div>
+        <div class="news-date">10.01.2026</div>
       </div>
       <div class="news-item">
         <div class="news-header">
           <span class="news-icon">🎬</span>
           <span class="news-title">Інструкція поводження при НС</span>
         </div>
-        <div class="news-date">05.01.2024</div>
+        <div class="news-date">05.01.2026</div>
       </div>
       <a href="#" class="news-more">Всі новини ›</a>
     </div>
@@ -423,7 +423,7 @@
     if (u === ADMIN_USER && p === ADMIN_PASS) {
       sessionStorage.setItem('sob_logged', 'true');
       document.getElementById('loginOverlay').classList.add('hidden');
-      document.getElementById('adminNameDisplay').textContent = 'Іваненко Іван';
+      document.getElementById('adminNameDisplay').textContent = 'Прокопа Ігор';
     } else {
       document.getElementById('loginError').style.display = 'block';
     }
